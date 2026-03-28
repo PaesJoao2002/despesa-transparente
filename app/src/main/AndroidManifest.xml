@@ -10,6 +10,7 @@
 		android:theme="@style/AppTheme">
 		<activity
 			android:name=".MainActivity"
+			android:exported="true"
 			android:configChanges="orientation|screenSize|keyboardHidden|smallestScreenSize|screenLayout"
 			android:hardwareAccelerated="true"
 			android:supportsPictureInPicture="true"
@@ -23,6 +24,7 @@
 		</activity>
 		<activity
 			android:name=".CopelActivity"
+			android:exported="false"
 			android:configChanges="orientation|screenSize|keyboardHidden|smallestScreenSize|screenLayout"
 			android:hardwareAccelerated="true"
 			android:supportsPictureInPicture="true"
@@ -30,16 +32,14 @@
 			android:screenOrientation="portrait" />
 		<activity
 			android:name=".SaneparActivity"
+			android:exported="false"
 			android:configChanges="orientation|screenSize|keyboardHidden|smallestScreenSize|screenLayout"
 			android:hardwareAccelerated="true"
 			android:supportsPictureInPicture="true"
 			android:theme="@style/NoActionBar"
 			android:screenOrientation="portrait" />
-		<activity
-			android:name=".DebugActivity"
-			android:screenOrientation="portrait" />
 		<uses-library
 			android:name="org.apache.http.legacy"
 			android:required="false" />
 	</application>
-</manifest>
+</manifest>
