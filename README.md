@@ -1,5 +1,8 @@
 # Despesa Transparente
 "Está mesmo pagando o que devia?"
+<p align="center">
+<img width="360" height="733" alt="image" src="https://github.com/user-attachments/assets/b6a5cc45-8fba-4174-b74d-d5c5215e4bfa" />
+</p>
 
 Despesa Transparente é um simples aplicativo que calcula a despesa de talões de consumo de energia que chegam mensalmente ao consumidor. Nele, você irá inserir apenas os dados de consumo, dispensando cadastros ou inserir dados pessoais. 
 
